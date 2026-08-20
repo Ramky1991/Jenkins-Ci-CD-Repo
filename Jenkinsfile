@@ -7,7 +7,7 @@ pipeline {
     }
 
     environment {
-        DOCKERHUB_USER = "nagarjunbujji"
+        DOCKERHUB_USER = "ramky1991"
         DOCKERHUB_REPO = "java-aks-app"
         IMAGE_TAG = "${BUILD_NUMBER}"
         IMAGE_NAME = "${DOCKERHUB_USER}/${DOCKERHUB_REPO}"
